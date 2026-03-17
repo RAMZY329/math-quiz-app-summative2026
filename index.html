@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <h1>Math Quiz App for Students</h1>
+        <div id="menu">
+            <h2>Select a Topic</h2>
+            <button onclick="startQuiz('fractions')">Operations on Fractions</button>
+            <button onclick="startQuiz('integers')">Operations on Integers</button>
+            <button onclick="startQuiz('exponents')">Exponents</button>
+            <button onclick="startQuiz('equations')">Equations with One Variable</button>
+            <button onclick="startQuiz('monomials')">Operations on Monomials</button>
+            <button onclick="startQuiz('simple')">Simple Equations</button>
+            <button onclick="startQuiz('percentage')">Percentage</button>
+            <button onclick="startQuiz('mixed')">Mixed Quiz (All Topics)</button>
+        </div>
+        <div id="quiz" style="display: none;">
+            <h2 id="topic-title"></h2>
+            <div id="quiz-meta">
+                <p id="progress"></p>
+                <p id="question-topic" class="badge" style="display: none;"></p>
+            </div>
+            <div id="question-container">
+                <p id="question-text"></p>
+                <div id="options"></div>
+            </div>
+            <div id="quiz-actions">
+                <button id="explain-btn" onclick="toggleExplanation()" style="display: none;">Explanation</button>
+                <button id="next-btn" onclick="nextQuestion()" style="display: none;">Next</button>
+            </div>
+            <div id="explanation" style="display: none;"></div>
+        </div>
+        <div id="results" style="display: none;">
+            <h2>Quiz Complete!</h2>
+            <p id="score"></p>
+            <div id="breakdown" style="display: none;"></div>
+            <button onclick="restart()">Restart</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
